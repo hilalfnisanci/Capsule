@@ -114,3 +114,7 @@ Contribution guidelines will be added once the project structure is established.
 ## License
 
 License TBD.
+
+## Test notu 3
+
+Eklenen repo PR testi 3.
