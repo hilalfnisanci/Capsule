@@ -114,3 +114,6 @@ Contribution guidelines will be added once the project structure is established.
 ## License
 
 License TBD.
+
+## Test notu
+Bu satır chat çok-repo testi için eklendi (23 Aralık).
