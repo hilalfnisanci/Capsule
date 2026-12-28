@@ -114,3 +114,4 @@ Contribution guidelines will be added once the project structure is established.
 ## License
 
 License TBD.
+Node version: see package.json.
